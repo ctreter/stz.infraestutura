@@ -1,4 +1,4 @@
-import { INITIAL_STORES } from './initialStores';
+import { INITIAL_STORES } from './initialStores.js';
 
 export default function handler(req: any, res: any) {
   if (req.method === 'GET') {
