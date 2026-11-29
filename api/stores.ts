@@ -1,4 +1,4 @@
-import { INITIAL_STORES } from '../src/data/initialStores';
+import { INITIAL_STORES } from './_data/initialStores';
 
 type ApiRequest = {
   method?: string;
