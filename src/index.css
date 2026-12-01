@@ -1,39 +1,60 @@
-@import "tailwindcss";
-
-@theme {
-  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+* {
+  box-sizing: border-box;
 }
 
-@layer base {
-  html,
-  body {
-    font-family: var(--font-sans);
-    overflow-x: hidden;
-    max-width: 100%;
-    overscroll-behavior-x: none;
-  }
-
-  .tabular-nums {
-    font-variant-numeric: tabular-nums;
-  }
-}
-
-/* Subtle engineering table scrollbars */
-.engineering-scroll::-webkit-scrollbar {
-  height: 8px;
-  width: 8px;
-}
-
-.engineering-scroll::-webkit-scrollbar-track {
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   background: #f1f5f9;
+  color: #0f172a;
 }
 
-.engineering-scroll::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
-  border-radius: 4px;
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
 }
 
-.engineering-scroll::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
+h1 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
 }
+
+.contador {
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.erro {
+  color: #b91c1c;
+  background: #fee2e2;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 0.9rem;
+}
+
+th {
+  background: #0f172a;
+  color: #fff;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
