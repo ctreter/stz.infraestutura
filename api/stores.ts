@@ -1,23 +1,16 @@
+// api/stores.ts
 import { INITIAL_STORES } from './_data/initialStores';
 
-type ApiRequest = {
-  method?: string;
-};
-
-type ApiResponse = {
-  status: (code: number) => ApiResponse;
-  json: (body: unknown) => void;
-};
-
-export default function handler(req: ApiRequest, res: ApiResponse): void {
-  if (req.method !== 'GET') {
-    res.status(405).json({ error: 'Somente GET disponível.' });
+export default function handler(req: { method?: string }, res: any) {
+  if (req.method === 'GET') {
+    res.status(200).json({
+      stores: INITIAL_STORES,
+      count: INITIAL_STORES.length,
+      lastModified: new Date().toISOString(),
+    });
     return;
   }
 
-  res.status(200).json({
-    stores: INITIAL_STORES,
-    count: INITIAL_STORES.length,
-  });
+  res.status(405).json({ error: 'Somente consulta (GET) disponível.' });
 }
 
