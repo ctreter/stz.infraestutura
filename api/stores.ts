@@ -1,5 +1,5 @@
 // api/stores.ts
-import { INITIAL_STORES } from './_data/initialStores';
+import { INITIAL_STORES } from './data/initialStores';
 
 export default function handler(req: { method?: string }, res: any) {
   if (req.method === 'GET') {
