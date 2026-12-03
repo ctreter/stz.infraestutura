@@ -65,3 +65,4 @@ export interface StoreAreaRecord {
   [key: string]: unknown;
 }
 
+
